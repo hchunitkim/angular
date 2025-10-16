@@ -1,0 +1,10 @@
+ @import 'bootstrap-icons/font/bootstrap-icons.css';
+
+.card-container {
+    display: flex;
+    justify-content: center; /* Horizontally centers the content */
+ /*   align-items: center;     Vertically centers the content */
+ /*   min-height: 100vh;       Ensures the container takes full viewport height for vertical centering */
+ /*    width: 100vw;           Ensures the container takes full viewport width for horizontal centering */
+}
+.ver-font { font-size: 20px; font-style: italic;}

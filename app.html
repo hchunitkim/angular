@@ -1,0 +1,303 @@
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * * The content below * * * * * * * * * * * -->
+<!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * -->
+<!-- * * * * * * * * * * and can be replaced.  * * * * * * * * * * -->
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- * * * * * * * * * Delete the template below * * * * * * * * * -->
+<!-- * * * * * * * to get started with your project! * * * * * * * -->
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+
+<style>
+  :host {
+    --bright-blue: oklch(51.01% 0.274 263.83);
+    --electric-violet: oklch(53.18% 0.28 296.97);
+    --french-violet: oklch(47.66% 0.246 305.88);
+    --vivid-pink: oklch(69.02% 0.277 332.77);
+    --hot-red: oklch(61.42% 0.238 15.34);
+    --orange-red: oklch(63.32% 0.24 31.68);
+
+    --gray-900: oklch(19.37% 0.006 300.98);
+    --gray-700: oklch(36.98% 0.014 302.71);
+    --gray-400: oklch(70.9% 0.015 304.04);
+
+    --red-to-pink-to-purple-vertical-gradient: linear-gradient(
+      180deg,
+      var(--orange-red) 0%,
+      var(--vivid-pink) 50%,
+      var(--electric-violet) 100%
+    );
+
+    --red-to-pink-to-purple-horizontal-gradient: linear-gradient(
+      90deg,
+      var(--orange-red) 0%,
+      var(--vivid-pink) 50%,
+      var(--electric-violet) 100%
+    );
+
+    --pill-accent: var(--bright-blue);
+
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+      "Segoe UI Symbol";
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1 {
+    font-size: 3.125rem;
+    color: var(--gray-900);
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: -0.125rem;
+    margin: 0;
+    font-family: "Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+      "Segoe UI Symbol";
+  }
+
+  p {
+    margin: 0;
+    color: var(--gray-700);
+  }
+
+  main {
+    width: 100%;
+    min-height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    box-sizing: inherit;
+    position: relative;
+  }
+
+  .angular-logo {
+    max-width: 9.2rem;
+  }
+
+  .content {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    max-width: 700px;
+    margin-bottom: 3rem;
+  }
+
+  .content h1 {
+    margin-top: 1.75rem;
+  }
+
+  .content p {
+    margin-top: 1.5rem;
+  }
+
+  .divider {
+    width: 1px;
+    background: var(--red-to-pink-to-purple-vertical-gradient);
+    margin-inline: 0.5rem;
+  }
+
+  .pill-group {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+
+  .pill {
+    display: flex;
+    align-items: center;
+    --pill-accent: var(--bright-blue);
+    background: color-mix(in srgb, var(--pill-accent) 5%, transparent);
+    color: var(--pill-accent);
+    padding-inline: 0.75rem;
+    padding-block: 0.375rem;
+    border-radius: 2.75rem;
+    border: 0;
+    transition: background 0.3s ease;
+    font-family: var(--inter-font);
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.4rem;
+    letter-spacing: -0.00875rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .pill:hover {
+    background: color-mix(in srgb, var(--pill-accent) 15%, transparent);
+  }
+
+  .pill-group .pill:nth-child(6n + 1) {
+    --pill-accent: var(--bright-blue);
+  }
+  .pill-group .pill:nth-child(6n + 2) {
+    --pill-accent: var(--electric-violet);
+  }
+  .pill-group .pill:nth-child(6n + 3) {
+    --pill-accent: var(--french-violet);
+  }
+
+  .pill-group .pill:nth-child(6n + 4),
+  .pill-group .pill:nth-child(6n + 5),
+  .pill-group .pill:nth-child(6n + 6) {
+    --pill-accent: var(--hot-red);
+  }
+
+  .pill-group svg {
+    margin-inline-start: 0.25rem;
+  }
+
+  .social-links {
+    display: flex;
+    align-items: center;
+    gap: 0.73rem;
+    margin-top: 1.5rem;
+  }
+
+  .social-links path {
+    transition: fill 0.3s ease;
+    fill: var(--gray-400);
+  }
+
+  .social-links a:hover svg path {
+    fill: var(--gray-900);
+  }
+
+  @media screen and (max-width: 650px) {
+    .content {
+      flex-direction: column;
+      width: max-content;
+    }
+
+    .divider {
+      height: 1px;
+      width: 100%;
+      background: var(--red-to-pink-to-purple-horizontal-gradient);
+      margin-block: 1.5rem;
+    }
+  }
+</style>
+
+
+
+
+      <div class="container-fluid row">
+        <div class="col-xs-6 col-md-9">
+          <h1><img class="img-responsive img-center" src="images/defaultlogo.giv" alt="DOT logo" title="DOT logo" /></h1>
+        </div>      
+        <div class="col-xs-6 col-md-3">
+          <h2><img class="img-responsive img-center" src="images/tran_serve_logo.png" alt="TRANServe logo" title="TRANServe logo" /></h2>
+        </div>        
+      </div>
+      <nav class="navbar navbar-expand-sm navbar-default">
+        <div class="container-fluid">
+          <ul id="navbar" class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" routerLink="mainhome">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" routerLink="application">Transit Application</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" routerLink="#" role="button" data-bs-toggle="dropdown">Approval Section</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" routerLink="approval" [queryParams]="{id: 11, appname: 'Pending Approving Official'}">Pending Approving Official</a></li>
+                <li><a class="dropdown-item" routerLink="approval" [queryParams]="{id: 11, appname: 'Pending Manager/Fund Certifier'}">Pending Manager/Fund Certifier</a></li>
+                <li><a class="dropdown-item" routerLink="approval" [queryParams]="{id: 11, appname: 'Pending Program Admin'}">Pending Program Admin</a></li>
+                <li role="separator" class="divider"><hr/></li>
+                <li><a class="dropdown-item" routerLink="approval" [queryParams]="{id: 11, appname: 'Approval Records'}">Approval Records</a></li>
+                <!-- <li><a class="dropdown-item" routerLink="approval" [state]="{tracingId: 123}">Disapproved Records</a></li> -->
+                <li><a class="dropdown-item" routerLink="approval" [queryParams]="{id: 11, appname: 'Disapproved Records'}">Disapproved Records</a></li>
+                <li><a class="dropdown-item" routerLink="approval" [queryParams]="{id: 11, appname: 'Completed Records'}">Completed Records</a></li>
+              </ul>
+            </li>            
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" routerLink="#" role="button" data-bs-toggle="dropdown">Utilities</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" routerLink="approval" [queryParams]="{id: 55, appname: 'My Account'}">My Account</a></li>
+                <li><a class="dropdown-item" routerLink="approval" [queryParams]="{id: 55, appname: 'Change Password'}">Change Password</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" routerLink="#" role="button" data-bs-toggle="dropdown">Admin</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" routerLink="approval" [queryParams]="{id: 22, appname: 'User Admin'}">User Admin</a></li>
+                <li><a class="dropdown-item" routerLink="approval" [queryParams]="{id: 22, appname: 'Add New User'}">Add New User</a></li>
+                <li><a class="dropdown-item" routerLink="approval" [queryParams]="{id: 22, appname: 'Agency Admin'}">Agency Admin</a></li>
+                <li><a class="dropdown-item" routerLink="approval" [queryParams]="{id: 22, appname: 'Role Admin'}">Role Admin</a></li>
+              </ul>
+            </li>   
+          </ul>
+          <ul class="nav navbar-nav navbar-right" role="menubar">
+            <li role="none" style="padding: 10px;"><a href="" role="menuitem" style="text-decoration: none;"><span class="bi bi-gear" aria-hidden="true"></span> User Name</a></li>
+            <li role="none" style="padding: 10px;"><a href="" role="menuitem" style="text-decoration: none;"><span class="bi bi-gear" aria-hidden="true"></span> Logout</a></li>
+
+          </ul>
+        </div>
+      </nav>
+
+      <router-outlet></router-outlet>
+
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
+<div class="ptbw-footer-section container-fluid"> 
+  <div class="row"> 
+    <!--<div class="visible-xs col-xs-2"> 
+      <div class="dropup"> 
+        <button class="btn dropdown-toggle ptbw-footer" type="button" id="footerLinks" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> 
+          Links <span class="caret"></span> </button> 
+        <ul class="dropdown-menu" aria-labelledby="footerLinks"> 
+          <li><a href="https&#x3a;&#x2f;&#x2f;www.transportation.gov&#x2f;citizen_services&#x2f;disability&#x2f;disability.html" target="_blank" rel="noreferrer">Accessibility</a></li> 
+          <li><a href="https&#x3a;&#x2f;&#x2f;www.transportation.gov&#x2f;ethics&#x2f;" target="_blank" rel="noreferrer">Ethics</a></li> 
+          <li><a href="https&#x3a;&#x2f;&#x2f;www.transportation.gov&#x2f;foia&#x2f;index.html" target="_blank" rel="noreferrer">FOIA</a></li> 
+          <li><a href="https&#x3a;&#x2f;&#x2f;docketsinfo.dot.gov&#x2f;Dataquality.cfm" target="_blank" rel="noreferrer">Information Quality</a></li> 
+          <li><a href="https&#x3a;&#x2f;&#x2f;www.civilrights.dot.gov&#x2f;civil-rights-awareness-enforcement&#x2f;employment-related&#x2f;affirmative-employment&#x2f;no-fear-act" target="_blank" rel="noreferrer">No Fear Act</a></li> 
+          <li><a href="https&#x3a;&#x2f;&#x2f;www.oig.dot.gov" target="_blank" rel="noreferrer">OIG Hotline</a></li> <li><a href="https&#x3a;&#x2f;&#x2f;www.paymentaccuracy.gov&#x2f;" target="_blank" rel="noreferrer">Payment Accuracy</a></li> 
+          <li><a href="https&#x3a;&#x2f;&#x2f;www.transportation.gov&#x2f;privacy.html" target="_blank" rel="noreferrer">Privacy Policy</a></li> 
+          <li><a href="https&#x3a;&#x2f;&#x2f;www.transportation.gov&#x2f;regulations.html" target="_blank" rel="noreferrer">Regulations</a></li> 
+          <li><a href="https&#x3a;&#x2f;&#x2f;www.transportation.gov&#x2f;osdbu&#x2f;" target="_blank" rel="noreferrer">Small Business</a></li> 
+          <li><a href="https&#x3a;&#x2f;&#x2f;www.usa.gov" target="_blank" rel="noreferrer">USA.gov</a></li> 
+          <li><a href="https&#x3a;&#x2f;&#x2f;www.transportation.gov&#x2f;web-policies" target="_blank" rel="noreferrer">Web Policies &amp; Notices</a></li> 
+          <li><a href="https&#x3a;&#x2f;&#x2f;www.whitehouse.gov" target="_blank" rel="noreferrer">WhiteHouse.gov</a></li> 
+        </ul> 
+      </div> 
+    </div> -->
+    <div class="hidden-xs col-sm-8 col-md-9"> 
+      <a class="ptbw-footer" href="https&#x3a;&#x2f;&#x2f;www.transportation.gov&#x2f;citizen_services&#x2f;disability&#x2f;disability.html" target="_blank" onClick="this.blur();" rel="noreferrer">Accessibility</a> 
+      <a class="ptbw-footer" href="https&#x3a;&#x2f;&#x2f;www.transportation.gov&#x2f;ethics&#x2f;" target="_blank" onClick="this.blur();" rel="noreferrer">Ethics</a> 
+      <a class="ptbw-footer" href="https&#x3a;&#x2f;&#x2f;www.transportation.gov&#x2f;foia&#x2f;index.html" target="_blank" onClick="this.blur();" rel="noreferrer">FOIA</a> 
+      <a class="ptbw-footer" href="https&#x3a;&#x2f;&#x2f;docketsinfo.dot.gov&#x2f;Dataquality.cfm" target="_blank" onClick="this.blur();" rel="noreferrer">Information Quality</a> 
+      <a class="ptbw-footer" href="https&#x3a;&#x2f;&#x2f;www.civilrights.dot.gov&#x2f;civil-rights-awareness-enforcement&#x2f;employment-related&#x2f;affirmative-employment&#x2f;no-fear-act" target="_blank" onClick="this.blur();" rel="noreferrer">No Fear Act</a> 
+      <a class="ptbw-footer" href="https&#x3a;&#x2f;&#x2f;www.oig.dot.gov" target="_blank" onClick="this.blur();" rel="noreferrer">OIG Hotline</a> <a class="ptbw-footer" href="https&#x3a;&#x2f;&#x2f;www.paymentaccuracy.gov&#x2f;" target="_blank" onClick="this.blur();" rel="noreferrer">Payment Accuracy</a> 
+      <a class="ptbw-footer" href="https&#x3a;&#x2f;&#x2f;www.transportation.gov&#x2f;privacy.html" target="_blank" onClick="this.blur();" rel="noreferrer">Privacy Policy</a> 
+      <a class="ptbw-footer" href="https&#x3a;&#x2f;&#x2f;www.transportation.gov&#x2f;regulations.html" target="_blank" onClick="this.blur();" rel="noreferrer">Regulations</a> 
+      <a class="ptbw-footer" href="https&#x3a;&#x2f;&#x2f;www.transportation.gov&#x2f;osdbu&#x2f;" target="_blank" onClick="this.blur();" rel="noreferrer">Small Business</a> 
+      <a class="ptbw-footer" href="https&#x3a;&#x2f;&#x2f;www.usa.gov" target="_blank" onClick="this.blur();" rel="noreferrer">USA.gov</a> 
+      <a class="ptbw-footer" href="https&#x3a;&#x2f;&#x2f;www.transportation.gov&#x2f;web-policies" target="_blank" onClick="this.blur();" rel="noreferrer">Web Policies &amp; Notices</a> 
+      <a class="ptbw-footer" href="https&#x3a;&#x2f;&#x2f;www.whitehouse.gov" target="_blank" onClick="this.blur();" rel="noreferrer">WhiteHouse.gov</a> 
+    </div> 
+    <div class="ptbw-footer-date col-xs-10 col-sm-4 col-md-3"> 
+       {{ currentDate | date:'fullDate' }}
+    </div> 
+  </div> 
+</div>
+
+
+
+
+
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * * The content above * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * * -->
+<!-- * * * * * * * * * * and can be replaced.  * * * * * * * * * * * -->
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * End of Placeholder  * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+
+
+
